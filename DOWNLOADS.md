@@ -1,39 +1,37 @@
 # Downloads / Stažení
 
-[Official product website / Oficiální web produktu](https://www.permisight.com/)
+## English
 
-Status recorded on 30 October 2026. This community page does not host installers.
-Use the official website to check currently offered packages and their beta labels.
+The personal edition is free. These downloads were verified on 5 December 2026.
 
-| Platform | Requirements for the Store candidate | Distribution status |
+| Platform | Download | Requirements |
 | --- | --- | --- |
-| Windows | Windows 11, x64 Intel/AMD | The public Microsoft Store product page is live; the Czech regional page was verified on 30 October 2026. |
-| Mac | macOS 13 or later, Apple Silicon or Intel | Version 1.0.1 is waiting for Apple review. Manual release follows approval. |
+| Windows 1.1.0.0 | [Install from the Microsoft Store](https://apps.microsoft.com/detail/9NRP7CKBK53P?cid=github-community) | Windows 11, x64 (Intel or AMD) |
+| Mac beta 1.0.6 (build 31) | [Download the signed and notarized ZIP](https://www.bsaudit.cz/downloads/permisight/beta-20261205-mac31/PermiSight-Mac-1.0.6-31-beta.zip) | macOS 13 or later, Intel or Apple Silicon |
 
-The Microsoft product identifier is `9NRP7CKBK53P`:
-[Microsoft product page](https://apps.microsoft.com/detail/9NRP7CKBK53P).
-This link identifies the intended product; it does not guarantee availability
-in every region. This page check was made on a Mac and does not replace an
-installation test from the Windows Store. A Mac App Store download link will
-be added after public release.
+The [official PermiSight website](https://www.permisight.com/) lists the current downloads.
+If you use an earlier Mac web beta, quit PermiSight, unzip the new download
+and replace PermiSight in Applications. On Windows, use the Microsoft Store
+to update the app.
 
-Application updates from a Store and updates to the detection catalog are
-different things. In PermiSight, the catalog can be checked manually in Settings.
-Moving from an earlier web beta to a Store package is not promised to be automatic.
+To update the **detection database**, open Settings in PermiSight and check for
+a catalog update. Both versions above can download the signed catalog. New
+detection data can be installed without reinstalling the app.
 
 ## Česky
 
-Stav k 30. říjnu 2026. Instalační soubory zde nehostujeme. Aktuálně nabízené
-balíčky a jejich označení beta najdete na oficiálním webu.
+Osobní edice je zdarma. Odkazy jsme ověřili 5. prosince 2026.
 
-- **Windows:** veřejná produktová stránka Microsoft Storu už funguje;
-  český region byl ověřen 30. října 2026. Aplikace je určená pro Windows 11,
-  x64 Intel/AMD. Kontrola stránky z Macu nenahrazuje skutečný instalační test
-  na Windows a nezaručuje dostupnost ve všech regionech.
-- **Mac:** kandidát pro macOS 13+, Apple Silicon i Intel, verze 1.0.1 čeká
-  na kontrolu Applu. Po schválení následuje ruční vydání; teprve potom
-  přidáme odkaz na stažení z Mac App Storu.
+| Platforma | Stažení | Systémové požadavky |
+| --- | --- | --- |
+| Windows 1.1.0.0 | [Instalovat z Microsoft Storu](https://apps.microsoft.com/detail/9NRP7CKBK53P?cid=github-community) | Windows 11, x64 (Intel nebo AMD) |
+| Beta pro Mac 1.0.6 (sestavení 31) | [Stáhnout podepsaný a notarizovaný ZIP](https://www.bsaudit.cz/downloads/permisight/beta-20261205-mac31/PermiSight-Mac-1.0.6-31-beta.zip) | macOS 13 nebo novější, Intel nebo Apple Silicon |
 
-Aktualizace programu přes obchod a aktualizace detekčního katalogu jsou dvě
-různé věci. Katalog můžete ručně ověřit v Nastavení aplikace. Automatický
-přechod starší webové bety na Store balíček není slíbený.
+Aktuální verze najdete na [českém webu PermiSightu](https://www.permisight.com/cs/).
+Pokud používáte starší webovou betu pro Mac, ukončete PermiSight, rozbalte
+stažený ZIP a nahraďte PermiSight ve složce Aplikace. Ve Windows získáte
+novou verzi programu přes Microsoft Store.
+
+Pro aktualizaci **detekční databáze** otevřete v PermiSightu Nastavení a zvolte
+Aktualizovat. Obě uvedené verze umějí stáhnout podepsaný katalog.
+Další detekční data lze získat bez přeinstalování aplikace.

@@ -6,8 +6,11 @@ Find the supported AI apps, local models and add-ons on your Windows PC or Mac
 in one place. Run a local check, explore the results and see which areas could
 not be checked.
 
-[Česky](README.cs.md) · [Website](https://www.permisight.com/) ·
-[Downloads and platform status](DOWNLOADS.md) · [Quick start](docs/QUICKSTART.en.md)
+**[Get PermiSight for Windows from the Microsoft Store](https://apps.microsoft.com/detail/9NRP7CKBK53P?cid=github-community)** ·
+**[Download the Mac beta 1.0.6 (31) from our website (ZIP)](https://www.bsaudit.cz/downloads/permisight/beta-20261205-mac31/PermiSight-Mac-1.0.6-31-beta.zip)**
+
+[Česky](README.cs.md) · [Official download page](https://www.permisight.com/) ·
+[Versions and requirements](DOWNLOADS.md) · [Quick start](docs/QUICKSTART.en.md)
 
 [Report a bug or missing tool](https://github.com/petrvesely1969/PermiSight-Community/issues/new/choose) ·
 [Questions and ideas](https://github.com/petrvesely1969/PermiSight-Community/discussions)
@@ -20,11 +23,10 @@ not be checked.
   browser extensions in supported locations.
 - Keep applications and models in separate, understandable views.
 - Review the evidence behind a finding and any limits on the check.
-- Save results, check for signed detection-catalog updates and voluntarily
-  send a supported report after reviewing it and confirming consent.
+- Save results locally and check for signed detection-catalog updates in Settings.
 
 The personal edition is free and works without an account. Scanning is local
-and read-only. Optional report submission and update checks use the internet.
+and read-only. Checking for updates uses the internet.
 
 ## See it in use
 

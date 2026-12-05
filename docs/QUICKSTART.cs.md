@@ -10,8 +10,9 @@
    Soubor modelu na disku a skutečně běžící služba představují různé důkazy.
 5. V **Nastavení** si prohlédněte pokrytí, uložte výsledky, vyberte místo
    jejich uložení nebo ověřte aktualizaci podepsaného detekčního katalogu.
-6. Chcete-li pomoci s vývojem detekce, použijte odeslání reportu v aplikaci.
-   Před potvrzením si prohlédněte obsah a příjemce. Odeslání je dobrovolné.
+6. Pokud nějaký nástroj chybí, vyberte [formulář pro chybějící detekci](https://github.com/petrvesely1969/PermiSight-Community/issues/new?template=missing_detection.yml)
+   a uveďte název a verzi nástroje. Soukromý dotaz z bety pro Mac můžete
+   poslat přes Kontakt v Nastavení.
 
 Jestliže část počítače nešla zkontrolovat, podívejte se na uvedený důvod.
 Může jít o oprávnění, nedostupné umístění nebo jiné omezení sběru; povolení

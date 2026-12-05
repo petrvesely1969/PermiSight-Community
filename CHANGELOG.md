@@ -1,7 +1,21 @@
 # Version notes / Poznámky k verzím
 
-These notes describe product versions, not a promise of availability in each
-distribution channel. See [Downloads](DOWNLOADS.md) for current channel status.
+See [Downloads](DOWNLOADS.md) for installers and system requirements.
+Odkazy pro obě platformy najdete na stránce [Stažení](DOWNLOADS.md#česky).
+
+## 2026-12-05
+
+- **Windows** — The Microsoft Store offers PermiSight 1.1.0.0 for x64 PCs.
+- **Mac** — The website offers beta 1.0.6 (build 31) for Intel and Apple Silicon.
+- **Detection catalog 7** — Both releases can download signed detection data
+  for 32 additional npm packages. Check for a catalog update in Settings.
+
+### Česky
+
+- **Windows** — V Microsoft Storu je PermiSight 1.1.0.0 pro počítače x64.
+- **Mac** — Z webu lze stáhnout betu 1.0.6 (sestavení 31) pro Intel i Apple Silicon.
+- **Detekční katalog 7** — Obě verze mohou stáhnout podepsaná data pro
+  rozpoznání dalších 32 npm balíčků. V Nastavení zvolte Aktualizovat.
 
 ## 1.0.1 — Store submission
 

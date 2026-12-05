@@ -10,8 +10,9 @@
    supported findings. A model file on disk is different from a running service.
 5. Open **Settings** to inspect coverage, save results, choose their location,
    or check for a signed detection-catalog update.
-6. If you want to help improve detection, use the in-app report action. Review
-   its contents and recipient before confirming. Submission is optional.
+6. To report a missing tool, open the [missing detection form](https://github.com/petrvesely1969/PermiSight-Community/issues/new?template=missing_detection.yml)
+   and give the tool name and version. For a private question on the Mac beta,
+   open Settings and choose Contact.
 
 If part of the computer could not be checked, inspect the stated reason. It
 can involve permissions, an unavailable location or another collection limit;

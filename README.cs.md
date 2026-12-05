@@ -6,8 +6,11 @@ Zjistěte na jednom místě, jaké podporované AI aplikace, místní modely a d
 máte ve Windows nebo na Macu. Spusťte místní kontrolu, prohlédněte výsledky
 a zjistěte, kterou část počítače se nepodařilo zkontrolovat.
 
-[English](README.md) · [Web](https://www.permisight.com/) ·
-[Stažení a stav platforem](DOWNLOADS.md) · [První kontrola](docs/QUICKSTART.cs.md)
+**[Stáhnout pro Windows z Microsoft Storu](https://apps.microsoft.com/detail/9NRP7CKBK53P?cid=github-community)** ·
+**[Stáhnout betu pro Mac 1.0.6 (31) z našeho webu (ZIP)](https://www.bsaudit.cz/downloads/permisight/beta-20261205-mac31/PermiSight-Mac-1.0.6-31-beta.zip)**
+
+[English](README.md) · [Oficiální stránka ke stažení](https://www.permisight.com/cs/) ·
+[Verze a systémové požadavky](DOWNLOADS.md#česky) · [První kontrola](docs/QUICKSTART.cs.md)
 
 [Nahlásit chybu nebo chybějící nástroj](https://github.com/petrvesely1969/PermiSight-Community/issues/new/choose) ·
 [Dotazy a nápady](https://github.com/petrvesely1969/PermiSight-Community/discussions)
@@ -20,11 +23,10 @@ a zjistěte, kterou část počítače se nepodařilo zkontrolovat.
   a CLI nástrojů a rozšíření prohlížečů v podporovaných umístěních.
 - Samostatné přehledy aplikací a modelů.
 - Podklady k jednotlivým nálezům a srozumitelnou informaci o omezené kontrole.
-- Uložení výsledků, ruční ověření aktualizace podepsaného katalogu a dobrovolné
-  odeslání podporovaného reportu po náhledu a vašem souhlasu.
+- Uložení výsledků do počítače a kontrola aktualizací podepsaného detekčního katalogu v Nastavení.
 
 Osobní edice je zdarma a funguje bez registrace. Kontrola probíhá místně
-a pouze čte. Dobrovolné odesílání reportů a ověřování aktualizací používá internet.
+a pouze čte. Při kontrole aktualizací se aplikace připojuje k internetu.
 
 ## Ukázka skutečné kontroly
 

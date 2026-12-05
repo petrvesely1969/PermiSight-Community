@@ -11,9 +11,9 @@ Public contact: **permisight@bsaudit.cz**, **+420 910 124 430**.
   application version/build, operating system, tool version and short steps.
   A catalog revision is useful if you know it; it is fine to say unknown.
 - **Question or idea:** use Discussions. English and Czech are welcome.
-- **A supported scan report:** use the report action in PermiSight, review the
-  preview and recipient, and decide whether to consent. The scan does not send
-  results automatically.
+- **A supported scan report:** if your version offers submission, review the
+  preview and recipient before confirming. The Mac web beta lets you export
+  results locally as HTML and contact support by email from Settings.
 - **Confidential or suspected security issue:** contact support privately with
   a minimal description first. Do not post exploitable details, personal data,
   credentials, raw reports or attachments in a public Issue or Discussion.
@@ -29,8 +29,9 @@ is not the private in-app report channel.
   Stačí verze a sestavení PermiSightu, operační systém, verze nástroje
   a krátký postup. Neznámou verzi katalogu nemusíte dohledávat.
 - Dotazy a nápady patří do Discussions. Pište klidně česky.
-- Podporovaný report posílejte dobrovolně z aplikace po náhledu a souhlasu.
-  Samotná kontrola výsledky automaticky neodesílá.
+- Pokud vaše verze nabízí odeslání reportu, před potvrzením si zkontrolujte
+  obsah a příjemce. Ve webové betě pro Mac můžete uložit výsledky do místního
+  HTML souboru a přes Kontakt v Nastavení napsat podpoře e-mail.
 - Důvěrný problém nebo podezření na bezpečnostní chybu nejprve stručně
   popište soukromě podpoře. Do veřejného příspěvku nevkládejte celý report,
   osobní údaje, přístupové údaje ani přílohy s důvěrným obsahem.
