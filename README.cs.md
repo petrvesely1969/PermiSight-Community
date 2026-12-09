@@ -10,7 +10,8 @@ a zjistěte, kterou část počítače se nepodařilo zkontrolovat.
 **[Stáhnout betu pro Mac 1.0.6 (31) z našeho webu (ZIP)](https://www.bsaudit.cz/downloads/permisight/beta-20261205-mac31/PermiSight-Mac-1.0.6-31-beta.zip)**
 
 [English](README.md) · [Oficiální stránka ke stažení](https://www.permisight.com/cs/) ·
-[Verze a systémové požadavky](DOWNLOADS.md#česky) · [První kontrola](docs/QUICKSTART.cs.md)
+[Verze a systémové požadavky](DOWNLOADS.md#česky) · [První kontrola](docs/QUICKSTART.cs.md) ·
+[Jak číst první výsledek ve Windows](docs/FIRST-WINDOWS-RESULT.cs.md)
 
 [Nahlásit chybu nebo chybějící nástroj](https://github.com/petrvesely1969/PermiSight-Community/issues/new/choose) ·
 [Dotazy a nápady](https://github.com/petrvesely1969/PermiSight-Community/discussions)

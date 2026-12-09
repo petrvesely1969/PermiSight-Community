@@ -10,7 +10,8 @@ not be checked.
 **[Download the Mac beta 1.0.6 (31) from our website (ZIP)](https://www.bsaudit.cz/downloads/permisight/beta-20261205-mac31/PermiSight-Mac-1.0.6-31-beta.zip)**
 
 [Česky](README.cs.md) · [Official download page](https://www.permisight.com/) ·
-[Versions and requirements](DOWNLOADS.md) · [Quick start](docs/QUICKSTART.en.md)
+[Versions and requirements](DOWNLOADS.md) · [Quick start](docs/QUICKSTART.en.md) ·
+[Read your first Windows result](docs/FIRST-WINDOWS-RESULT.en.md)
 
 [Report a bug or missing tool](https://github.com/petrvesely1969/PermiSight-Community/issues/new/choose) ·
 [Questions and ideas](https://github.com/petrvesely1969/PermiSight-Community/discussions)
